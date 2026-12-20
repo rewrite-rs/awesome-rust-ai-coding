@@ -40,6 +40,7 @@ Model Context Protocol servers that expose Rust tooling to coding agents.
 - [snowmead/rust-docs-mcp](https://github.com/snowmead/rust-docs-mcp) - MCP server for agents to explore Rust crate documentation, analyze source code, and inspect dependency structure.
 - [terhechte/cursor-rust-tools](https://github.com/terhechte/cursor-rust-tools) - MCP server giving LLMs access to Rust Analyzer, crate docs, and cargo commands.
 - [zeenix/rust-analyzer-mcp](https://github.com/zeenix/rust-analyzer-mcp) - MCP server providing rust-analyzer integration: hover info, definitions, references.
+- [Vestige](https://github.com/samvallad33/vestige) - Native Rust MCP server and deterministic nervous system for AI coding agents enforcing hard sub-millisecond code rules, signed Strata causal logs, and offline Ed25519 DSSE PR proofs.
 
 ## Agent Plugins
 
